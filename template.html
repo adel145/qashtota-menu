@@ -1,0 +1,92 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>منيو قشطوطة | תפריט קשטוטה</title>
+<meta name="description" content="منيو قشطوطة لكل الفروع. تصفّح الحلويات والمشروبات والأسعار.">
+<meta name="theme-color" content="#062453">
+<meta property="og:title" content="قشطوطة | קשטוטה">
+<meta property="og:type" content="website">
+{{share}}
+<link rel="icon" href="icon.png">
+<link rel="image_src" href="preview.jpg">
+<link rel="preload" as="image" href="img/far-farah-large.webp">
+<script>
+try {
+ const locale = localStorage.getItem('qashtota-language');
+ document.documentElement.lang = locale==='ar'||locale==='he' ? locale : /^(he|iw)\b/i.test(navigator.language)?'he':'ar';
+} catch { document.documentElement.lang = /^(he|iw)\b/i.test(navigator.language)?'he':'ar' }
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="menu.js" defer></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="7.3"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+ <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="tiles" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+ <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6.4 7 1-5.1 5 1.2 7-6.1-3.3-6.2 3.3 1.2-7-5-5 7-1Z"/></symbol>
+ <symbol id="splash" viewBox="0 0 80 68"><path d="M73 54C59 34 3 42 3 24 4 4 56 21 73 54M77 42C74 25 46 8 57 2 68-4 79 22 77 42M68 60C50 58 31 75 26 64 20 53 53 51 68 60" fill="currentColor" stroke="none"/></symbol>
+</svg>
+<div class="cover" id="top">
+ <header><div class="wrap topbar">
+  <a href="#top" class="brand"><img src="logo.webp" width="136" height="74" alt="قشطوطة" data-he="קשטוטה"></a>
+  <div class="tools js"><button class="language"><svg><use href="#world"/></svg><span></span></button><button class="find" data-label="search"><svg><use href="#search"/></svg></button></div>
+ </div></header>
+ <div class="stage wrap" data-slide="0">
+  <h1><span lang="ar">حلو يا حلو</span><span lang="he">מה מתחשק לך היום?</span>
+   <svg class="underline" viewBox="0 0 300 35" aria-hidden="true"><path d="M7 28Q126-16 287 13C305 17 302 22 286 20 180 8 89 16 15 34 1 37-1 31 7 28Z"/></svg>
+  </h1>
+  <div class="art" dir="ltr">
+   <svg class="swirl rear" viewBox="0 0 800 500" aria-hidden="true">
+    <path class="ribbon" d="M-550 450C-160 547 151 1 640 78C817 106 810 234 657 320Q815 155 623 129C144 65 -91 717 -550 604Z"/>
+    <path class="flick" d="M-420 563C-112 531 179 38 514 50C210 58 -128 634 -420 610Z"/>
+   </svg>
+   <svg class="splash" aria-hidden="true"><use href="#splash"/></svg>
+   <div class="crumbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+   <div class="focus" aria-live="polite">{{first}}</div>{{others}}
+   <svg class="swirl front" viewBox="0 0 800 500" aria-hidden="true"><path class="ribbon" d="M739 254C665 367 433 449 199 464 111 470 93 453 160 453 359 449 642 347 739 254Z"/><path class="flick" d="M635 361C563 415 346 497 265 476 366 478 553 406 635 361Z"/></svg>
+  </div>
+  <div class="controls js">
+   <button data-step="-1" data-label="prev"><svg><use href="#chevron"/></svg></button>
+   <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+   <button data-step="1" data-label="next"><svg><use href="#chevron"/></svg></button>
+  </div>
+  <a class="cta" href="#menu"><span lang="ar">شوف المنيو</span><span lang="he">לתפריט</span><svg><use href="#arrow"/></svg></a>
+ </div>
+ <svg class="wave" viewBox="0 0 1440 108" preserveAspectRatio="none" aria-hidden="true">
+  <path fill="#50c7fa" d="M0 2C250 7 307 112 680 75C361 148 131 27 0 65Z"/>
+  <path fill="currentColor" d="M0 29C220 7 361 118 758 67S1229-23 1440 39V109H0Z"/>
+ </svg>
+</div>
+<main id="menu">
+ <div class="dock">
+  <div class="wrap toolbar">
+   <button id="jump" class="js" data-label="sections" aria-haspopup="dialog"><svg><use href="#tiles"/></svg><span lang="ar">الأقسام</span><span lang="he">קטגוריות</span></button>
+   <nav id="rail" data-label="sections">{{rail}}</nav>
+   <div class="tools js"><button class="language"><span></span></button><button class="find" data-label="search"><svg><use href="#search"/></svg></button></div>
+   <div id="searchbar" role="search" hidden>
+    <svg><use href="#search"/></svg><input id="query" type="text" enterkeyhint="search" autocomplete="off" data-label="search">
+    <button id="clear" hidden><span lang="ar">مسح</span><span lang="he">ניקוי</span></button>
+    <button id="cancel" data-label="close"><svg><use href="#cross"/></svg></button>
+   </div>
+  </div>
+ </div>
+ <div class="notice wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></svg><p>{{note}}</p></div>
+ <p id="result" role="status" class="wrap"></p>
+ {{groups}}
+</main>
+<footer>
+ <a href="#menu"><svg><use href="#arrow"/></svg><span lang="ar">رجوع للمنيو</span><span lang="he">חזרה לתפריט</span></a>
+ <img src="logo.webp" alt="قشطوطة" data-he="קשטוטה" width="112" height="61" loading="lazy">
+</footer>
+<dialog aria-labelledby="dialogTitle">
+ <div class="actions"><button id="dismiss" data-label="close" autofocus><svg><use href="#cross"/></svg></button><button class="language"><svg><use href="#world"/></svg><span></span></button></div>
+ <div id="sheet"></div>
+</dialog>
+</body>
+</html>
