@@ -1,0 +1,1354 @@
+{
+  "brand": {
+    "ar": "قشطوطة",
+    "he": "קשטוטה"
+  },
+  "currency": "ILS",
+  "branchScope": "all",
+  "availabilityNote": {
+    "ar": "الأسعار موحّدة في كل الفروع. قد يختلف توفّر الأصناف من فرع لآخر.",
+    "he": "המחירים אחידים בכל הסניפים. זמינות המוצרים עשויה להשתנות מסניף לסניף."
+  },
+  "categories": [
+    {
+      "id": "qashtota",
+      "name": {
+        "ar": "قشطوطة والكلاسيكيات",
+        "he": "קשטוטה והקלאסיקות"
+      }
+    },
+    {
+      "id": "farfoushka",
+      "name": {
+        "ar": "فرفوشكا وسبيشل",
+        "he": "פרפושקה וספיישלים"
+      }
+    },
+    {
+      "id": "koshari",
+      "name": {
+        "ar": "كشري",
+        "he": "קושארי"
+      }
+    },
+    {
+      "id": "desserts",
+      "name": {
+        "ar": "كيك وحلويات الكاسات",
+        "he": "עוגות וקינוחי כוס"
+      }
+    },
+    {
+      "id": "warm",
+      "name": {
+        "ar": "حلويات دافية",
+        "he": "חם ומתוק"
+      }
+    },
+    {
+      "id": "treats",
+      "name": {
+        "ar": "كريب، بان كيك والمزيد",
+        "he": "קרפ, פנקייק ועוד"
+      }
+    },
+    {
+      "id": "hot-bites",
+      "name": {
+        "ar": "لقمات سخنة",
+        "he": "חם ומלוח"
+      }
+    },
+    {
+      "id": "cold",
+      "name": {
+        "ar": "مشروبات باردة",
+        "he": "משקאות קרים"
+      }
+    },
+    {
+      "id": "frozen",
+      "name": {
+        "ar": "بوظة ويوغورت",
+        "he": "גלידה ויוגורט"
+      }
+    },
+    {
+      "id": "hot-drinks",
+      "name": {
+        "ar": "مشروبات سخنة",
+        "he": "משקאות חמים"
+      }
+    },
+    {
+      "id": "sharing",
+      "name": {
+        "ar": "بوكسات اللّمّة",
+        "he": "מארזים לשיתוף"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "classic",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة",
+        "he": "קשטוטה"
+      },
+      "priceILS": 35,
+      "description": {
+        "ar": "كريمة باتيسيير، كيكة إسفنجية وكريمة فانيلا.",
+        "he": "קרם פטיסייר, עוגת ספוג עשירה וקרם וניל."
+      },
+      "searchAliases": [
+        "كشطوطة",
+        "Qashtota",
+        "قشطوطه",
+        "קשתותה"
+      ],
+      "image": "img/classic.webp"
+    },
+    {
+      "id": "fruits",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة فواكه",
+        "he": "קשטוטה פירות"
+      },
+      "priceILS": 40,
+      "description": {
+        "ar": "قشطوطة مع فواكه الموسم.",
+        "he": "קשטוטה עם פירות העונה."
+      },
+      "image": "img/fruits.webp"
+    },
+    {
+      "id": "lolita",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة لوليتا",
+        "he": "קשטוטה לוליטה"
+      },
+      "priceILS": 40,
+      "description": {
+        "ar": "كورن فليكس، كريمة باتيسيير وعسل.",
+        "he": "קורנפלקס, קרם פטיסייר ודבש."
+      },
+      "recommended": true,
+      "image": "img/lolita.webp"
+    },
+    {
+      "id": "mix",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة ميكس",
+        "he": "קשטוטה מיקס"
+      },
+      "priceILS": 38,
+      "description": {
+        "ar": "شوكولاتة حسب اختيارك، منها نوتيلا، بيضاء، فستق، كيندر، أوريو، لوتوس وحلاوة.",
+        "he": "שוקולד לבחירה, למשל נוטלה, לבן, פיסטוק, קינדר, אוראו, לוטוס או חלבה."
+      },
+      "image": "img/mix.webp"
+    },
+    {
+      "id": "bamba",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة بمبا",
+        "he": "קשטוטה במבה"
+      },
+      "priceILS": 40,
+      "description": {
+        "ar": "بمبا وشوكولاتة حسب اختيارك.",
+        "he": "במבה ושוקולד לבחירה."
+      },
+      "image": "img/bamba.webp"
+    },
+    {
+      "id": "kariot",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة كريوت",
+        "he": "קשטוטה כריות"
+      },
+      "priceILS": 40,
+      "description": {
+        "ar": "حبوب كريوت وشوكولاتة حسب اختيارك.",
+        "he": "דגני כריות ושוקולד לבחירה."
+      },
+      "searchAliases": [
+        "كاريوت",
+        "كريوت",
+        "Kariot"
+      ],
+      "recommended": true,
+      "image": "img/kariot.webp"
+    },
+    {
+      "id": "lua",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة لوا",
+        "he": "קשטוטה לוא׳ה"
+      },
+      "priceILS": 40,
+      "description": {
+        "ar": "كريمة باتيسيير، فواكه موسمية، طبقة بسكوت وصوص نوتيلا.",
+        "he": "קרם פטיסייר, פירות עונתיים, שכבת עוגיות ורוטב נוטלה."
+      },
+      "recommended": true,
+      "image": "img/lua.webp"
+    },
+    {
+      "id": "dubai",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة دبي",
+        "he": "קשטוטה דובאי"
+      },
+      "priceILS": 40,
+      "description": {
+        "ar": "مع كريمة دبي، نوتيلا وفستق.",
+        "he": "עם ממרח דובאי, נוטלה ופיסטוק."
+      },
+      "searchAliases": [
+        "Dubai"
+      ],
+      "image": "img/dubai.webp"
+    },
+    {
+      "id": "marshmallow",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة مارشميلو",
+        "he": "קשטוטה מרשמלו"
+      },
+      "priceILS": 38,
+      "image": "img/marshmallow.webp"
+    },
+    {
+      "id": "pecan",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة بيكان",
+        "he": "קשטוטה פיקאן"
+      },
+      "priceILS": 38,
+      "image": "img/pecan.webp"
+    },
+    {
+      "id": "oats",
+      "category": "qashtota",
+      "name": {
+        "ar": "قشطوطة شوفان وعسل",
+        "he": "קשטוטה שיבולת שועל ודבש"
+      },
+      "priceILS": 38,
+      "image": "img/oats.webp"
+    },
+    {
+      "id": "jumaira",
+      "category": "qashtota",
+      "name": {
+        "ar": "جميرا",
+        "he": "ג׳ומירה"
+      },
+      "priceILS": 30,
+      "description": {
+        "ar": "كيكة كاكاو ونوتيلا مع فتات بسكوت وطبقة شوكولاتة.",
+        "he": "עוגת קקאו ונוטלה עם פירורי ביסקוויט ושכבת שוקולד."
+      },
+      "recommended": true,
+      "image": "img/jumaira.webp"
+    },
+    {
+      "id": "trilece",
+      "category": "qashtota",
+      "name": {
+        "ar": "تريليتشا",
+        "he": "טרילצ׳ה"
+      },
+      "priceILS": 30,
+      "searchAliases": [
+        "تريليتشي",
+        "تريليتشيا",
+        "Tres leches"
+      ],
+      "image": "img/trilece.webp"
+    },
+    {
+      "id": "far-dubai",
+      "category": "farfoushka",
+      "name": {
+        "ar": "فرفوشكا دبي",
+        "he": "פרפושקה דובאי"
+      },
+      "priceILS": 38,
+      "description": {
+        "ar": "كيكة كاكاو، كريمة دبي بالفستق وطبقة شوكولاتة.",
+        "he": "עוגת קקאו, ממרח פיסטוק דובאי ושכבת שוקולד."
+      },
+      "image": "img/far-dubai.webp"
+    },
+    {
+      "id": "far-chocolate",
+      "category": "farfoushka",
+      "name": {
+        "ar": "فرفوشكا شوكولاتة",
+        "he": "פרפושקה שוקולד"
+      },
+      "priceILS": 38,
+      "image": "img/far-chocolate.webp"
+    },
+    {
+      "id": "far-farah",
+      "category": "farfoushka",
+      "name": {
+        "ar": "فرفوشكا فرح",
+        "he": "פרפושקה פרח"
+      },
+      "priceILS": 38,
+      "description": {
+        "ar": "كيكة كاكاو مع موس فراولة وشراب الفراولة.",
+        "he": "עוגת קקאו עם מוס תות וסירופ תות."
+      },
+      "searchAliases": [
+        "תות",
+        "توت أرضي",
+        "فراولة",
+        "strawberry"
+      ],
+      "image": "img/far-farah.webp"
+    },
+    {
+      "id": "far-bueno",
+      "category": "farfoushka",
+      "name": {
+        "ar": "فرفوشكا بوينو",
+        "he": "פרפושקה בוינו"
+      },
+      "priceILS": 38,
+      "description": {
+        "ar": "كيكة كاكاو مع طبقة بوينو وتغطية شوكولاتة.",
+        "he": "עוגת קקאו עם שכבת שוקולד בואנו וציפוי שוקולד."
+      },
+      "searchAliases": [
+        "בואנו",
+        "بوينو",
+        "Bueno"
+      ],
+      "image": "img/far-bueno.webp"
+    },
+    {
+      "id": "far-oreo",
+      "category": "farfoushka",
+      "name": {
+        "ar": "فرفوشكا أوريو",
+        "he": "פרפושקה אוריאו"
+      },
+      "priceILS": 38,
+      "description": {
+        "ar": "كيكة كاكاو مع شوكولاتة أوريو وبسكوت أوريو.",
+        "he": "עוגת קקאו עם שוקולד אוראו ועוגיות אוראו."
+      },
+      "searchAliases": [
+        "אוראו",
+        "Oreo"
+      ],
+      "image": "img/far-oreo.webp"
+    },
+    {
+      "id": "apple-crunch",
+      "category": "farfoushka",
+      "name": {
+        "ar": "أبل كرانش",
+        "he": "אפל קראנץ׳"
+      },
+      "priceILS": 38,
+      "description": {
+        "ar": "كيكة فانيلا، موس جبنة، مربّى تفاح وجرانولا مقرمشة.",
+        "he": "עוגת ספוג וניל, מוס גבינה, קונפיטורת תפוחים וגרנולה פריכה."
+      },
+      "image": "img/apple-crunch.webp"
+    },
+    {
+      "id": "de-paris",
+      "category": "farfoushka",
+      "name": {
+        "ar": "دي باريس",
+        "he": "דה פריז"
+      },
+      "priceILS": 70,
+      "description": {
+        "ar": "كيكة إسفنجية مع نوتيلا وكريمة باتيسيير، وطبقة حسب اختيارك.",
+        "he": "עוגת ספוג בנוטלה וקרם פטיסייר, עם שכבה לבחירה."
+      },
+      "choices": [
+        {
+          "ar": "فواكه",
+          "he": "פירות"
+        },
+        {
+          "ar": "ميكس شوكولاتة",
+          "he": "מיקס שוקולד"
+        },
+        {
+          "ar": "دبي",
+          "he": "דובאי"
+        },
+        {
+          "ar": "فراولة",
+          "he": "תות"
+        }
+      ],
+      "searchAliases": [
+        "De Paris",
+        "דה פריס",
+        "دي باري"
+      ],
+      "image": "img/de-paris.webp"
+    },
+    {
+      "id": "koshari",
+      "category": "koshari",
+      "name": {
+        "ar": "كشري",
+        "he": "קושארי"
+      },
+      "priceILS": 38,
+      "description": {
+        "ar": "رز بحليب مع عجينة بقلاوة، شعيرات كنافة، مكسّرات وصوص كيندر.",
+        "he": "אורז בחלב עם בצק בקלאווה, שערות כנאפה, פיצוחים ורוטב קינדר."
+      },
+      "searchAliases": [
+        "קושרי",
+        "كوشري"
+      ],
+      "recommended": true,
+      "image": "img/koshari.webp"
+    },
+    {
+      "id": "koshari-dubai",
+      "category": "koshari",
+      "name": {
+        "ar": "كشري دبي",
+        "he": "קושארי דובאי"
+      },
+      "priceILS": 40,
+      "description": {
+        "ar": "رز بحليب، عجينة بقلاوة، شعيرات كنافة وشوكولاتة دبي.",
+        "he": "אורז בחלב, בצק בקלאווה, שערות כנאפה ושוקולד דובאי."
+      },
+      "image": "img/koshari-dubai.webp"
+    },
+    {
+      "id": "koshari-fruit",
+      "category": "koshari",
+      "name": {
+        "ar": "كشري فواكه",
+        "he": "קושארי פירות"
+      },
+      "priceILS": 40,
+      "description": {
+        "ar": "رز بحليب مع فواكه وشوكولاتة.",
+        "he": "אורז בחלב עם פירות ושוקולד."
+      },
+      "image": "img/koshari-fruit.webp"
+    },
+    {
+      "id": "koshari-choco",
+      "category": "koshari",
+      "name": {
+        "ar": "كشري شوكولاتة",
+        "he": "קושרי שוקולד"
+      },
+      "priceILS": 40,
+      "description": {
+        "ar": "كيكة كاكاو ونوتيلا، فتات بسكوت وطبقة شوكولاتة حسب اختيارك.",
+        "he": "עוגת קקאו ונוטלה, פירורי ביסקוויט ושכבת שוקולד לבחירה."
+      },
+      "searchAliases": [
+        "קושארי שוקולד"
+      ],
+      "image": "img/koshari-choco.webp"
+    },
+    {
+      "id": "choco-crunch",
+      "category": "desserts",
+      "name": {
+        "ar": "شوكو كرانش",
+        "he": "שוקו קראנץ׳"
+      },
+      "priceILS": 35,
+      "description": {
+        "ar": "كيكة إسفنجية بنوتيلا وكريمة فانيلا، مع شوكولاتة وفتات مقرمش.",
+        "he": "עוגת ספוג בנוטלה, קרם וניל, שוקולד ופירורי קראנץ׳."
+      },
+      "image": "img/choco-crunch.webp"
+    },
+    {
+      "id": "linda",
+      "category": "desserts",
+      "name": {
+        "ar": "ليندا",
+        "he": "לינדה"
+      },
+      "priceILS": 35,
+      "description": {
+        "ar": "كيكة إسفنجية مع نوتيلا، موس شوكولاتة، كريمة كراميل وطبقة شوكولاتة.",
+        "he": "עוגת ספוג בנוטלה, מוס שוקולד, קרם כרמל ושכבת שוקולד."
+      },
+      "image": "img/linda.webp"
+    },
+    {
+      "id": "red-velvet",
+      "category": "desserts",
+      "name": {
+        "ar": "ريد فيلفت",
+        "he": "רד וולווט"
+      },
+      "priceILS": 35,
+      "description": {
+        "ar": "طبقات ريد فيلفت مع كريمة فانيلا وقشطة وفتات الكيك.",
+        "he": "שכבות של עוגת רד וולווט, קרם וניל ושמנת בציפוי פירורים."
+      },
+      "searchAliases": [
+        "رد فلفت",
+        "רד ולווט",
+        "Red velvet"
+      ],
+      "image": "img/red-velvet.webp"
+    },
+    {
+      "id": "chocolate-bear",
+      "category": "desserts",
+      "name": {
+        "ar": "دبدوب الشوكولاتة",
+        "he": "דובון שוקולד"
+      },
+      "priceILS": 35,
+      "description": {
+        "ar": "موس شوكولاتة محشو بشوكولاتة دبي.",
+        "he": "מוס שוקולד במילוי שוקולד דובאי."
+      },
+      "image": "img/chocolate-bear.webp"
+    },
+    {
+      "id": "tiramisu",
+      "category": "desserts",
+      "name": {
+        "ar": "تيراميسو",
+        "he": "טירמיסו"
+      },
+      "priceILS": 35,
+      "description": {
+        "ar": "بسكوت إسفنجي بالإسبريسو مع موس فانيلا.",
+        "he": "ביסקוויט ספוג באספרסו ושכבת מוס וניל."
+      },
+      "searchAliases": [
+        "Tiramisu"
+      ],
+      "image": "img/tiramisu.webp"
+    },
+    {
+      "id": "san-sebastian",
+      "category": "desserts",
+      "name": {
+        "ar": "سان سيباستيان",
+        "he": "סאן סבסטיאן"
+      },
+      "priceILS": 35,
+      "description": {
+        "ar": "كيكة جبنة مخبوزة مع شوكولاتة.",
+        "he": "עוגת גבינה אפויה בתוספת שוקולד."
+      },
+      "searchAliases": [
+        "סן סבסטיאן",
+        "San Sebastian",
+        "تشيز كيك"
+      ],
+      "image": "img/san-sebastian.webp"
+    },
+    {
+      "id": "fruit-cup",
+      "category": "desserts",
+      "name": {
+        "ar": "كاسة فواكه الموسم",
+        "he": "כוס פירות עונתיים"
+      },
+      "priceILS": 30,
+      "image": "img/fruit-cup.webp"
+    },
+    {
+      "id": "london",
+      "category": "desserts",
+      "name": {
+        "ar": "كاسة لندن",
+        "he": "קינוח לונדון"
+      },
+      "priceILS": 35,
+      "description": {
+        "ar": "كريمة فستق، فراولة، شعيرات كنافة ونوتيلا.",
+        "he": "ממרח פיסטוק, תותים, שערות כנאפה ונוטלה."
+      },
+      "searchAliases": [
+        "لندن",
+        "London",
+        "תות דובאי",
+        "فراولة دبي"
+      ],
+      "recommended": true,
+      "image": "img/london.webp"
+    },
+    {
+      "id": "lotus-cup",
+      "category": "desserts",
+      "name": {
+        "ar": "كرامبوليا لوتوس",
+        "he": "קרמבוליה לוטוס"
+      },
+      "priceILS": 35,
+      "description": {
+        "ar": "كيكة إسفنجية بالحليب واللوتوس مع طبقة شوكولاتة لوتوس.",
+        "he": "עוגת ספוג בחלב ולוטוס עם שכבת שוקולד לוטוס."
+      },
+      "image": "img/lotus-cup.webp"
+    },
+    {
+      "id": "choco-cup",
+      "category": "desserts",
+      "name": {
+        "ar": "كرامبوليا شوكولاتة",
+        "he": "קרמבליה שוקולד"
+      },
+      "priceILS": 30,
+      "description": {
+        "ar": "كيكة إسفنجية بالحليب والفانيلا مع شوكولاتة نوتيلا.",
+        "he": "עוגת ספוג בחלב ובווניל ושכבת שוקולד נוטלה."
+      },
+      "recommended": true,
+      "image": "img/choco-cup.webp"
+    },
+    {
+      "id": "dalal-cup",
+      "category": "desserts",
+      "name": {
+        "ar": "كرامبوليا دلال",
+        "he": "קרמבליה דלאל"
+      },
+      "priceILS": 30,
+      "description": {
+        "ar": "كيكة إسفنجية بالحليب والفانيلا، كريمة باتيسيير وطبقة شوكولاتة.",
+        "he": "עוגת ספוג בחלב ובווניל, קרם פטיסייר ושכבת שוקולד."
+      },
+      "image": "img/dalal-cup.webp"
+    },
+    {
+      "id": "tricolad",
+      "category": "desserts",
+      "name": {
+        "ar": "تري كولاد",
+        "he": "טריקולאד"
+      },
+      "priceILS": 30,
+      "description": {
+        "ar": "شوكولاتة مرّة، موس شوكولاتة بالحليب وشوكولاتة بيضاء.",
+        "he": "שוקולד מריר, מוס שוקולד חלב ושוקולד לבן."
+      },
+      "searchAliases": [
+        "טריקולד",
+        "تريكولاد"
+      ],
+      "image": "img/tricolad.webp"
+    },
+    {
+      "id": "farah-cup",
+      "category": "desserts",
+      "name": {
+        "ar": "كرامبوليا فرح",
+        "he": "קרמבליה פרח"
+      },
+      "priceILS": 30,
+      "description": {
+        "ar": "طبقة فتات، موس فراولة وشراب فراولة.",
+        "he": "שכבת פירורים, מוס תות וסירופ תות."
+      },
+      "image": "img/farah-cup.webp"
+    },
+    {
+      "id": "brulee",
+      "category": "warm",
+      "name": {
+        "ar": "كريم بروليه",
+        "he": "קרם ברולה"
+      },
+      "priceILS": 30,
+      "searchAliases": [
+        "كريم برولي",
+        "crème brûlée"
+      ],
+      "image": "img/brulee.webp"
+    },
+    {
+      "id": "apple-croision",
+      "category": "warm",
+      "name": {
+        "ar": "كروزيون التفاح",
+        "he": "קרוזיון תפוח"
+      },
+      "priceILS": 30,
+      "description": {
+        "ar": "كريمة لوز، تفاح وكريم بروليه.",
+        "he": "קרם שקדים, תפוח וקרם ברולה."
+      },
+      "image": "img/apple-croision.webp"
+    },
+    {
+      "id": "souffle",
+      "category": "warm",
+      "name": {
+        "ar": "سوفليه",
+        "he": "סופלה"
+      },
+      "priceILS": 30,
+      "searchAliases": [
+        "סופליה",
+        "سوفلي"
+      ],
+      "image": "img/souffle.webp"
+    },
+    {
+      "id": "cookies",
+      "category": "warm",
+      "name": {
+        "ar": "كوكيز",
+        "he": "קוקיז"
+      },
+      "priceILS": 35,
+      "choices": [
+        {
+          "ar": "شوكولاتة",
+          "he": "שוקולד"
+        },
+        {
+          "ar": "أمستردام فستق",
+          "he": "אמסטרדם פיסטוק"
+        },
+        {
+          "ar": "ريد فيلفت",
+          "he": "רד וולווט"
+        }
+      ],
+      "recommended": true,
+      "image": "img/cookies.webp"
+    },
+    {
+      "id": "brownies",
+      "category": "warm",
+      "name": {
+        "ar": "براونيز",
+        "he": "בראוניז"
+      },
+      "priceILS": 30,
+      "recommended": true,
+      "image": "img/brownies.webp"
+    },
+    {
+      "id": "berry-brownies",
+      "category": "warm",
+      "name": {
+        "ar": "براونيز توت بري",
+        "he": "בראוניז פירות יער"
+      },
+      "priceILS": 30,
+      "image": "img/berry-brownies.webp"
+    },
+    {
+      "id": "fudge",
+      "category": "warm",
+      "name": {
+        "ar": "فادج بوم شوكولاتة",
+        "he": "פאדג׳ בום שוקולד"
+      },
+      "priceILS": 35,
+      "image": "img/fudge.webp"
+    },
+    {
+      "id": "croissant",
+      "category": "treats",
+      "name": {
+        "ar": "كرواسون شوكولاتة",
+        "he": "קרואסון שוקולד"
+      },
+      "variants": [
+        {
+          "label": {
+            "ar": "شوكولاتة",
+            "he": "שוקולד"
+          },
+          "priceILS": 35
+        },
+        {
+          "label": {
+            "ar": "مع إضافات",
+            "he": "עם תוספות"
+          },
+          "priceILS": 40
+        },
+        {
+          "label": {
+            "ar": "مع بوظة",
+            "he": "עם גלידה"
+          },
+          "priceILS": 45
+        }
+      ],
+      "image": "img/croissant.webp"
+    },
+    {
+      "id": "crepe",
+      "category": "treats",
+      "name": {
+        "ar": "كريب وكريب دبي",
+        "he": "קרפ וקרפ דובאי"
+      },
+      "variants": [
+        {
+          "label": {
+            "ar": "كريب",
+            "he": "קרפ"
+          },
+          "priceILS": 30
+        },
+        {
+          "label": {
+            "ar": "كريب دبي",
+            "he": "קרפ דובאי"
+          },
+          "priceILS": 45
+        }
+      ],
+      "searchAliases": [
+        "كريب دبي",
+        "קרפ דובאי",
+        "crepe"
+      ],
+      "image": "img/crepe.webp"
+    },
+    {
+      "id": "pancake-balls",
+      "category": "treats",
+      "name": {
+        "ar": "كرات بان كيك",
+        "he": "כדורי פנקייק"
+      },
+      "priceILS": 25,
+      "description": {
+        "ar": "١٠ قطع",
+        "he": "10 יחידות"
+      },
+      "searchAliases": [
+        "ميني بان كيك",
+        "بانكيك"
+      ],
+      "image": "img/pancake-balls.webp"
+    },
+    {
+      "id": "waffle",
+      "category": "treats",
+      "name": {
+        "ar": "وافل بلجيكي",
+        "he": "וופל בלגי"
+      },
+      "priceILS": 38,
+      "searchAliases": [
+        "وافل",
+        "ופל בלגי"
+      ],
+      "image": "img/waffle.webp"
+    },
+    {
+      "id": "pancakes",
+      "category": "treats",
+      "name": {
+        "ar": "بان كيك",
+        "he": "פנקייק"
+      },
+      "priceILS": 38,
+      "description": {
+        "ar": "٣ قطع",
+        "he": "3 יחידות"
+      },
+      "searchAliases": [
+        "بانكيك",
+        "pancakes"
+      ],
+      "image": "img/pancakes.webp"
+    },
+    {
+      "id": "nachos",
+      "category": "hot-bites",
+      "name": {
+        "ar": "ناتشوز",
+        "he": "נאצ׳וס"
+      },
+      "priceILS": 25,
+      "searchAliases": [
+        "ناتشوس"
+      ],
+      "image": "img/nachos.webp"
+    },
+    {
+      "id": "corn",
+      "category": "hot-bites",
+      "name": {
+        "ar": "ذرة سخنة",
+        "he": "תירס חם"
+      },
+      "priceListILS": [
+        12,
+        18
+      ],
+      "description": {
+        "ar": "مع زبدة وبهارات.",
+        "he": "עם חמאה ותבלינים."
+      },
+      "extras": [
+        {
+          "label": {
+            "ar": "إضافة جبنة",
+            "he": "תוספת גבינה"
+          },
+          "priceListILS": [
+            3,
+            5
+          ]
+        }
+      ],
+      "image": "img/corn.webp"
+    },
+    {
+      "id": "makdouha",
+      "category": "hot-bites",
+      "name": {
+        "ar": "مقدوحة",
+        "he": "מקדוחה"
+      },
+      "priceILS": 10,
+      "image": "img/makdouha.webp"
+    },
+    {
+      "id": "makdouha-choco",
+      "category": "hot-bites",
+      "name": {
+        "ar": "مقدوحة شوكولاتة",
+        "he": "מקדוחה שוקולד"
+      },
+      "priceILS": 8,
+      "description": {
+        "ar": "خبزة سخنة محشية بالشوكولاتة.",
+        "he": "לחמנייה חמה במילוי שוקולד."
+      },
+      "image": "img/makdouha-choco.webp"
+    },
+    {
+      "id": "kumpir",
+      "category": "hot-bites",
+      "name": {
+        "ar": "كومبير",
+        "he": "קומפייר"
+      },
+      "priceILS": 39,
+      "description": {
+        "ar": "بطاطا مشوية مع جبنة وزبدة، صوصات وبهارات حسب اختيارك. من الإضافات المتاحة فليفلة، فطر، زيتون، ذرة، بصل، نقانق، سلامي، تونة وأجبان.",
+        "he": "תפוח אדמה אפוי עם גבינה וחמאה, רטבים ותבלינים לבחירה. בין התוספות פלפל, פטריות, זיתים, תירס, בצל, נקניקיות, סלמי, טונה וגבינות."
+      },
+      "searchAliases": [
+        "קומפיר",
+        "كمبير",
+        "بطاطا",
+        "Kumpir"
+      ],
+      "recommended": true,
+      "image": "img/kumpir.webp"
+    },
+    {
+      "id": "mojito",
+      "category": "cold",
+      "name": {
+        "ar": "موهيتو",
+        "he": "מוחיטו"
+      },
+      "priceILS": 25,
+      "description": {
+        "ar": "اختار النكهة والأساس، ومنقدّمه مع نعنع وليمون.",
+        "he": "טעם ובסיס לבחירה, מוגש עם נענע ולימון."
+      },
+      "searchAliases": [
+        "موخيتو",
+        "Mojito"
+      ],
+      "image": "img/mojito.webp"
+    },
+    {
+      "id": "milkshake",
+      "category": "cold",
+      "name": {
+        "ar": "ميلك شيك",
+        "he": "מילקשייק"
+      },
+      "priceILS": 28,
+      "description": {
+        "ar": "مع بوظة فانيلا ونكهة حسب اختيارك.",
+        "he": "על בסיס גלידת וניל, בטעם לבחירה."
+      },
+      "choices": [
+        {
+          "ar": "شوكولاتة",
+          "he": "שוקולד"
+        },
+        {
+          "ar": "كيندر",
+          "he": "קינדר"
+        },
+        {
+          "ar": "لوتوس",
+          "he": "לוטוס"
+        },
+        {
+          "ar": "فستق",
+          "he": "פיסטוק"
+        },
+        {
+          "ar": "فراولة",
+          "he": "תות"
+        },
+        {
+          "ar": "بيغل مالح",
+          "he": "בייגל מלוח"
+        },
+        {
+          "ar": "شيك فواكه",
+          "he": "שייק פירות"
+        }
+      ],
+      "extras": [
+        {
+          "label": {
+            "ar": "إضافة بروتين",
+            "he": "תוספת חלבון"
+          },
+          "priceILS": 5
+        }
+      ],
+      "searchAliases": [
+        "ميلكشيك",
+        "מילקשיק"
+      ],
+      "image": "img/milkshake.webp"
+    },
+    {
+      "id": "iced",
+      "category": "cold",
+      "name": {
+        "ar": "آيس كافيه أو باشن فروت",
+        "he": "אייס קפה או פסיפלורה"
+      },
+      "priceILS": 23,
+      "choices": [
+        {
+          "ar": "آيس كافيه",
+          "he": "אייס קפה"
+        },
+        {
+          "ar": "باشن فروت",
+          "he": "פסיפלורה"
+        }
+      ],
+      "searchAliases": [
+        "قهوة باردة",
+        "باسيفلورا",
+        "آيس كوفي",
+        "ايس كافيه"
+      ],
+      "image": "img/iced.webp"
+    },
+    {
+      "id": "fakhfakhina",
+      "category": "cold",
+      "name": {
+        "ar": "فخفخينا",
+        "he": "פחפחינה"
+      },
+      "priceILS": 30,
+      "description": {
+        "ar": "ميلك شيك فراولة، أناناس وتمر مع فواكه طازجة، فول سوداني وكرة بوظة حسب اختيارك.",
+        "he": "מילקשייק תות, אננס ותמרים עם פירות טריים, בוטנים וכדור גלידה לבחירה."
+      },
+      "searchAliases": [
+        "פכפכינה",
+        "فخفخينة"
+      ],
+      "image": "img/fakhfakhina.webp"
+    },
+    {
+      "id": "crushed",
+      "category": "cold",
+      "name": {
+        "ar": "عصير مجروش",
+        "he": "גרוס"
+      },
+      "priceILS": 28,
+      "choices": [
+        {
+          "ar": "ليموناضة",
+          "he": "לימונדה"
+        },
+        {
+          "ar": "ليمون ونعنع",
+          "he": "לימונענע"
+        },
+        {
+          "ar": "ليمون ونعنع مع أناناس",
+          "he": "לימונענע עם אננס"
+        },
+        {
+          "ar": "أناناس",
+          "he": "אננס"
+        }
+      ],
+      "image": "img/crushed.webp"
+    },
+    {
+      "id": "fresh",
+      "category": "cold",
+      "name": {
+        "ar": "عصير طبيعي",
+        "he": "סחוט"
+      },
+      "priceILS": 28,
+      "choices": [
+        {
+          "ar": "برتقال",
+          "he": "תפוזים"
+        },
+        {
+          "ar": "رمّان",
+          "he": "רימון"
+        },
+        {
+          "ar": "جزر",
+          "he": "גזר"
+        },
+        {
+          "ar": "تفاح",
+          "he": "תפוח"
+        }
+      ],
+      "image": "img/fresh.webp"
+    },
+    {
+      "id": "yogurt",
+      "category": "frozen",
+      "name": {
+        "ar": "يوغورت",
+        "he": "יוגורט"
+      },
+      "priceListILS": [
+        22,
+        29,
+        35
+      ],
+      "searchAliases": [
+        "يوغرت",
+        "فروزن يوغورت",
+        "زبادي"
+      ],
+      "image": "img/yogurt.webp"
+    },
+    {
+      "id": "ice-cream",
+      "category": "frozen",
+      "name": {
+        "ar": "كرات بوظة",
+        "he": "כדורי גלידה"
+      },
+      "variants": [
+        {
+          "label": {
+            "ar": "كرة واحدة",
+            "he": "כדור אחד"
+          },
+          "priceILS": 10
+        },
+        {
+          "label": {
+            "ar": "كرتان",
+            "he": "שני כדורים"
+          },
+          "priceILS": 18
+        },
+        {
+          "label": {
+            "ar": "٣ كرات",
+            "he": "שלושה כדורים"
+          },
+          "priceILS": 26
+        }
+      ],
+      "searchAliases": [
+        "آيس كريم",
+        "ايسكريم",
+        "גלידה"
+      ],
+      "image": "img/ice-cream.webp"
+    },
+    {
+      "id": "espresso",
+      "category": "hot-drinks",
+      "name": {
+        "ar": "إسبريسو",
+        "he": "אספרסו"
+      },
+      "priceILS": 10,
+      "searchAliases": [
+        "اسبريسو",
+        "espresso"
+      ],
+      "image": "img/espresso.webp"
+    },
+    {
+      "id": "coffee",
+      "category": "hot-drinks",
+      "name": {
+        "ar": "نسكافيه أو كابتشينو",
+        "he": "נס קפה או הפוך"
+      },
+      "variants": [
+        {
+          "label": {
+            "ar": "صغير",
+            "he": "קטן"
+          },
+          "priceILS": 13
+        },
+        {
+          "label": {
+            "ar": "كبير",
+            "he": "גדול"
+          },
+          "priceILS": 16
+        }
+      ],
+      "searchAliases": [
+        "נס קפה",
+        "הפוך",
+        "هفوخ",
+        "نس كافيه"
+      ],
+      "image": "img/coffee.webp"
+    },
+    {
+      "id": "hot-lotus",
+      "category": "hot-drinks",
+      "name": {
+        "ar": "هوت لوتوس",
+        "he": "הוט לוטוס"
+      },
+      "priceILS": 18,
+      "recommended": true,
+      "image": "img/hot-lotus.webp"
+    },
+    {
+      "id": "hot-choco",
+      "category": "hot-drinks",
+      "name": {
+        "ar": "هوت شوكليت",
+        "he": "הוט שוקולד"
+      },
+      "priceILS": 18,
+      "searchAliases": [
+        "هوت شوكولاتة",
+        "هوت شوكوليت",
+        "شوكولاتة ساخنة"
+      ],
+      "image": "img/hot-choco.webp"
+    },
+    {
+      "id": "hot-marshmallow",
+      "category": "hot-drinks",
+      "name": {
+        "ar": "هوت مارشميلو",
+        "he": "הוט מרשמלו"
+      },
+      "priceILS": 18,
+      "image": "img/hot-marshmallow.webp"
+    },
+    {
+      "id": "shokolata",
+      "category": "hot-drinks",
+      "name": {
+        "ar": "شوكولاتة",
+        "he": "שוקולטה"
+      },
+      "priceILS": 15,
+      "searchAliases": [
+        "شوكولاطة",
+        "שוקלתה"
+      ],
+      "image": "img/shokolata.webp"
+    },
+    {
+      "id": "sahlab",
+      "category": "hot-drinks",
+      "name": {
+        "ar": "سحلب",
+        "he": "סחלב"
+      },
+      "priceILS": 20,
+      "image": "img/sahlab.webp"
+    },
+    {
+      "id": "box-hot",
+      "category": "sharing",
+      "name": {
+        "ar": "لمّة دافية",
+        "he": "חגיגה חמה"
+      },
+      "priceILS": 100,
+      "image": "img/box-hot.webp"
+    },
+    {
+      "id": "box-sweet",
+      "category": "sharing",
+      "name": {
+        "ar": "لمّة حلوة",
+        "he": "חגיגה מתוקה"
+      },
+      "priceILS": 110,
+      "image": "img/box-sweet.webp"
+    },
+    {
+      "id": "box-winter",
+      "category": "sharing",
+      "name": {
+        "ar": "شتا دافي",
+        "he": "חגיגת חורף"
+      },
+      "priceILS": 100,
+      "image": "img/box-winter.webp"
+    },
+    {
+      "id": "box-office",
+      "category": "sharing",
+      "name": {
+        "ar": "لمّة المكتب",
+        "he": "חגיגה משרדית"
+      },
+      "priceILS": 110,
+      "image": "img/box-office.webp"
+    }
+  ]
+}
