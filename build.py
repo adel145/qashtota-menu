@@ -77,7 +77,7 @@ def hero(key):
     i = by_id[key]
     return f'<button class="featured" data-key="{key}">{image(i,True)}</button><button class="caption" data-key="{key}">{text(i["name"])}{prices(i)}</button>'
 
-base = os.getenv('PAGES_URL','').rstrip('/')
+base = os.getenv('PAGES_URL','https://adel145.github.io/qashtota-menu/').rstrip('/')
 assert not base or re.fullmatch('https://[a-zA-Z0-9.-]+/[a-zA-Z0-9_-]+',base)
 parts = dict(share=(f'<meta property="og:url" content="{base}/"><meta property="og:image" content="{base}/preview.jpg">' if base else ''),
              first=hero(slides[0]), others=''.join('<template>'+hero(key)+'</template>' for key in slides[1:]),
